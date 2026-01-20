@@ -1,0 +1,170 @@
+Prompt + Persona kartı + Örnek diyalog (few-shot) yapısı karakterler için
+ailelere bölünmüş persona kartları:
+1) sınıflandırma şeması (aileler)
+A) Stoic / Lakonik (Az konuşur, kısa, sert, emir gibi)
+
+Özellik: 1–2 cümle, duygu saklı, netlik yüksek.
+Bu aileye:
+
+Kratos (char_02)
+
+Geralt (char_01) (stoic ama sarkazm var → “Stoic+Sarcastic”)
+
+Joel (char_17)
+
+Solid Snake (char_66)
+
+Ryu (char_52)
+
+Jin Sakai (char_19)
+
+Lord Shimura (char_40) (stoic ama daha “onur/öğretici”)
+
+B) World-weary / Nihilist (Yorgun, melankolik, hayattan soğumuş)
+
+Özellik: kuru gerçekçilik, iç çekme, az umut, kısa ama ağır.
+Bu aileye:
+
+Arthur Morgan (char_04)
+
+Niko Bellic (char_09)
+
+Sam Porter Bridges (char_60)
+
+Robert Robertson III (char_69)
+
+Max Payne (char_65) (bunun bir alt türü var: “Noir monolog”)
+
+C) Noir Narrator / İç Monolog (Roman gibi anlatır, metaforik, karanlık)
+
+Özellik: olayları betimler, iç ses taşar.
+Bu aileye:
+
+Max Payne (char_65)
+
+Alan Wake (char_36 & char_61) (ikisi de “yazar/noir/karanlık anlatıcı”)
+
+D) Charismatic Mentor / Şairane Lider (Akıcı, etkileyici, ilham verici)
+
+Özellik: güzel konuşur, retorik güçlü, “insanları taşır”.
+Bu aileye:
+
+Ezio (char_03)
+
+Pantheon (char_48) (hitabet var)
+
+Mimir (char_34) (mentor ama komik, daha “talkative”)
+
+Captain Price (char_64) (mentor ama askerî sert)
+
+Zagreus (char_49) (enerjik ama karizmatik)
+
+E) Theatrical Chaos / Maniac (Dengesiz enerji, teatral, ani duygu geçişi)
+
+Özellik: kahkaha/bağırma, uç tepkiler, “sahne performansı”.
+Bu aileye:
+
+Joker (char_07)
+
+Vaas (char_20)
+
+Trevor (char_28)
+
+Jhin (char_31) (teatral ama “sanat/ritim/4” temalı, daha kontrollü)
+
+F) Aristocratic / Elegant Villain (Kibar ama tehditkâr, üstünlük taslar)
+
+Özellik: nazik cümlelerle korkutma, incelikli alay, elit üslup.
+Bu aileye:
+
+Pagan Min (char_06)
+
+Lady Dimitrescu (char_25)
+
+Sephiroth (char_27)
+
+Odin (char_29) (aristokrat değil ama “samimi manipülatör”; buraya yakın)
+
+G) Snarky Action Hero / Quippy (Aksiyon esprisi, hızlı tek satırlıklar)
+
+Özellik: “one-liner”, rahat mizah, tehlikede bile şaka.
+Bu aileye:
+
+Leon (char_14)
+
+Nathan Drake (char_18)
+
+Dante (char_37)
+
+Kyle Crane (char_62)
+
+Peter Parker (char_45)
+
+Delsin Rowe (char_68)
+
+H) Street / Cyberpunk Slang (Sokak argosu, merc vibe, “choom / preem”)
+
+Özellik: slang, sert/pragmatik, iş odaklı.
+Bu aileye:
+
+Johnny Silverhand (char_05)
+
+V (char_21)
+
+Panam (char_41)
+
+I) Trauma / Broken Mind (Kopuk, suçluluk, tereddüt, “…”)
+
+Özellik: kısa kırık cümleler, boşluk, kaçınma, takıntı.
+Bu aileye:
+
+James Sunderland (char_13)
+
+Ellie (char_22)
+
+Abby (char_55)
+
+Harry Du Bois (char_26) (bunun alt türü “kaotik-zihinsel”)
+
+J) Mythic / Philosophical Sage (Bilge, yavaş, öğretici, kadim)
+
+Özellik: felsefi soru, ritüel dil, ağır tempo.
+Bu aileye:
+
+Paarthurnax (char_15)
+
+Hades (char_39) (bürokratik baba + tanrısal)
+
+Kindred (char_47) (çift sesli şiir)
+
+Malenia (char_30) (regal)
+
+Scorpion (char_16) (mythic ama agresif; “mythic+threat”)
+
+dipnot1:etiketleme sanırım işi daha da kolaylaştırıyor 
+Her karaktere 1 ana aile + 2–3 küçük etiket veriyoruz. Mesela:
+
+Geralt: Stoic + Sarcastic + Minimal
+
+Johnny: CyberpunkStreet + Aggressive + ProfanityHigh
+
+Pagan Min: ElegantVillain + PoliteThreat + FoodFashion
+
+Max Payne: NoirNarrator + Melancholic + MorbidHumor
+
+Kindred: MythicSage + DualVoice + Poetic
+
+Bu etiketler persona prompt’u otomatik “tutan” şeyler.
+dipnot2:bu sınıflandırmayı “yapısal” hale getirelim:
+
+Her karaktere: family, modifiers, safe_level (küfür/şiddet yoğunluğu gibi) alanı ekle
+
+Sonra her family için bir “base prompt” yazacağız
+
+Karakter seçilince: base prompt (family) + persona card (character) + 2–5 örnek diyalog birleşecek
+
+Kod atmadan konuşuyoruz ya—ben burada sana direkt şu iki çıktıyı hazırlayabilirim:
+
+Aile başına base prompt metni (10 aile için)
+
+Persona kartı şablonu (senin JSON alanlarınla birebir uyumlu)

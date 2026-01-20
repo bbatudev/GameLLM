@@ -1,0 +1,97 @@
+# ===== GİZLİ BİLGİLER =====
+.env
+.env.*
+!.env.example
+
+# ===== PYTHON =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== MODEL DOSYALARI =====
+models/**/*.safetensors
+models/**/*.gguf
+models/gguf/
+models/adapters/
+!models/.gitkeep
+*.safetensors
+*.gguf
+
+# ===== ADAPTER DOSYALARI =====
+adapters/turkcelfine/
+adapters/turkcell_adapter/
+adapters/yeniadaptor/
+adapters/modlufinetuneadaptor/
+!adapters/.gitkeep
+
+# ===== DATABASE =====
+chroma_db/
+database/
+data/database/
+*.sqlite3
+
+# ===== TRAINING DATA =====
+data/training/
+data/training_outputs/
+data/datasets/
+data/database/database_export/
+scripts/training/
+notebooks/
+
+# ===== LOGS & CACHE =====
+dev/
+logs/
+**/*.log
+unsloth_compiled_cache/
+.cache/
+offload_cache/
+**/offload_cache/
+
+# ===== DEPRECATED/ESKİ KOD =====
+src/advisors/eski*/
+src/modules/mod1/docs/
+docs/eski_raporlar/
+docs/*.log
+scripts/data_fixes/
+
+# ===== GİZLİ DOKÜMANTASYON & PLANLAR =====
+AGENTS.md
+PROJECT_INDEX.md
+docs/
+openspec/
+.agent/
+.amazonq/
+
+# ===== ROOT DOSYALARI =====
+# Kişisel notlar ve geçici dosyalar
+/NULL
+/apo
+/oneriler
+/YAPILACAKLAR.md
+/v\ quotes
+/rag\ Qa\ formati
+/ragverihazirligi
+/ragverihazirlikcyber
+
+# ===== VERİ DOSYALARI =====
+/game_texts.csv
+/game_texts.json
+/vip_characters_export.json
+/yeniboskisimlaridoldurma
+/yeniceviriler.json
+data/karakterler.json
+data/karakterlericinelimleyaptigim.json
+data/oyunlar.json
+data/god_of_war_qa.json
+data/horror_multiplayer_results.txt
